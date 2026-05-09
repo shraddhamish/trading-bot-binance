@@ -1,6 +1,7 @@
 # Simplified Trading Bot - Binance Futures Testnet
 
 ## Features
+
 - MARKET and LIMIT orders
 - BUY and SELL support
 - CLI validation
@@ -32,3 +33,14 @@ python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
 ```bash
 python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price 90000
 ```
+
+## Bonus Feature
+
+Implemented Enhanced CLI UX with:
+
+- Input validation
+- Structured CLI arguments
+- Order request summary
+- Clear response formatting
+- Success/failure feedback
+- Error handling messages
